@@ -1,8 +1,3 @@
-//! EdDSA Cryptosuite v2022 implementation.
-//!
-//! This is the successor of the EdDSA Cryptosuite v2020.
-//!
-//! See: <https://w3c.github.io/vc-di-eddsa/>
 use k256::sha2::Sha256;
 use ssi_data_integrity_core::{
     canonicalization::{CanonicalizeClaimsAndConfiguration, HashCanonicalClaimsAndConfiguration},
@@ -13,12 +8,13 @@ use ssi_data_integrity_core::{
 use ssi_verification_methods::Multikey;
 use static_iref::iri;
 
-/// EdDSA Cryptosuite v2020.
+/// The `eddsa-2022` cryptosuite, a draft version of the `eddsa-rdfc-2022`
+/// cryptosuite.
 ///
-/// This is a legacy cryptographic suite for the usage of the EdDSA algorithm
-/// and Curve25519. It is recommended to use `edssa-2022` instead.
+/// This is only provided for compatibility with applications based on the
+/// EDDSA cryptosuite draft.
 ///
-/// See: <https://w3c.github.io/vc-di-eddsa/#the-ed25519signature2020-suite>
+/// See: <https://www.w3.org/TR/2023/WD-vc-di-eddsa-20230714/#eddsa-2022>
 #[derive(Debug, Default, Clone, Copy)]
 pub struct EdDsa2022;
 
