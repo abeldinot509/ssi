@@ -8,3 +8,5 @@ Rust implementation of the [did:ethr][] DID Method, based on the [ssi][] library
 
 [did:ethr]: https://github.com/decentralized-identity/ethr-did-resolver/blob/master/doc/did-method-spec.md
 [ssi]: https://github.com/spruceid/ssi/
+
+<!-- Auto-update: 2025-10-10T04:17:24.674377 -->
