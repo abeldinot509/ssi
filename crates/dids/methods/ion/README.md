@@ -15,3 +15,5 @@ the ION/Sidetree node is to be stored in config TBD.
 [DID Method]: https://www.w3.org/TR/did-core/#methods
 [ssi]: https://github.com/spruceid/ssi/
 [Sidetree REST API]: https://identity.foundation/sidetree/api/
+
+<!-- Auto-update: 2025-10-12T19:15:32.000168 -->
